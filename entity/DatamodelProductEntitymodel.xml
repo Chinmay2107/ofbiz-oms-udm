@@ -835,7 +835,7 @@ under the License.
         <field name="smallImageUrl" type="text-intermediate"></field>
         <field name="mediumImageUrl" type="text-intermediate"></field>
         <field name="largeImageUrl" type="text-intermediate"></field>
-        <field name="detailImageUrl" type="text-long"></field>
+        <field name="detailImageUrl" type="text-intermediate"></field>
         <field name="originalImageUrl" type="text-intermediate"></field>
         <field name="detailScreen" type="text-medium"></field>
         <field name="inventoryMessage" type="text-medium"></field>
